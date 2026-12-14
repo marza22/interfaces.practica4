@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Optimizar imágenes MurciaGram",
+      "type": "process",
+      "command": "bash",
+      "args": ["scripts/optimizar.sh"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
